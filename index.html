@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Futuristic sci-fi planetary dashboard interface for Aurelia-9." />
+    <title>Aurelia-9 Planetary Dashboard</title>
+    <link rel="stylesheet" href="src/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <div class="background-grid" aria-hidden="true"></div>
+
+      <header class="top-header grid-shell">
+        <div class="brand-card glass-card">
+          <div class="brand-mark icon-hex" aria-hidden="true"></div>
+          <div>
+            <p class="micro-label">NASA / Apple Lab</p>
+            <h1>Planetary Atlas</h1>
+          </div>
+        </div>
+        <div class="header-actions">
+          <div class="status-pill glass-card">
+            <span class="pulse" aria-hidden="true"></span>
+            <div>
+              <p class="micro-label">System Status</p>
+              <strong>All telemetry nominal</strong>
+            </div>
+          </div>
+          <div class="user-card glass-card">
+            <div class="avatar icon-user" aria-hidden="true"></div>
+            <div class="user-meta">
+              <span>Cmdr. Vale</span>
+              <small>Level 42 Explorer</small>
+              <div class="mini-bar" aria-label="Explorer progress"><i></i></div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <section class="dashboard-grid grid-shell">
+        <aside class="left-sidebar glass-card">
+          <div class="panel-title">
+            <p class="micro-label">Catalog</p>
+            <strong>Tracked Worlds</strong>
+          </div>
+          <nav class="planet-list" aria-label="Planet catalog">
+            <a class="planet-row active" href="#" aria-current="page">
+              <span class="planet-thumb" style="--a:#86f2ee; --b:#ffab8b" aria-hidden="true"></span>
+              <span><strong>Aurelia-9</strong><small>Prime candidate</small></span>
+            </a>
+            <a class="planet-row" href="#">
+              <span class="planet-thumb" style="--a:#c6e6ff; --b:#8dd1ff" aria-hidden="true"></span>
+              <span><strong>Kepler-186f</strong><small>Temperate zone</small></span>
+            </a>
+            <a class="planet-row" href="#">
+              <span class="planet-thumb" style="--a:#ffd4a8; --b:#f1847c" aria-hidden="true"></span>
+              <span><strong>Eos Delta</strong><small>Dawn colony</small></span>
+            </a>
+            <a class="planet-row" href="#">
+              <span class="planet-thumb" style="--a:#8be8ff; --b:#7aa8ff" aria-hidden="true"></span>
+              <span><strong>Nereid V</strong><small>Ocean world</small></span>
+            </a>
+            <a class="planet-row" href="#">
+              <span class="planet-thumb" style="--a:#e7d4ff; --b:#cdd6e5" aria-hidden="true"></span>
+              <span><strong>Vesta Minoris</strong><small>Survey hold</small></span>
+            </a>
+          </nav>
+          <div class="sidebar-footer">
+            <span class="line-icon icon-aperture" aria-hidden="true"></span>
+            <div>
+              <p class="micro-label">Active Scan</p>
+              <strong>Deep orbit array</strong>
+            </div>
+          </div>
+        </aside>
+
+        <main class="center-stage">
+          <section class="hero-copy">
+            <p class="micro-label">Exoplanet / Habitability Index 91.8</p>
+            <h2>Aurelia-9</h2>
+            <p>Pastel cyan oceans, coral cloud bands, and a stable magnetosphere make this world a premium target for the next expedition window.</p>
+          </section>
+
+          <div class="orbital-field" aria-label="Aurelia-9 orbital visualization">
+            <div class="orbit orbit-one" aria-hidden="true"></div>
+            <div class="orbit orbit-two" aria-hidden="true"></div>
+            <div class="orbit orbit-three" aria-hidden="true"></div>
+            <div class="planet-sphere" aria-hidden="true"><span class="cloud-layer"></span><span class="shine"></span></div>
+            <div class="moon-tag" style="left:17%; top:23%">
+              <span class="moon-dot" aria-hidden="true"></span>
+              <div class="moon-label glass-card"><strong>MN-01 / LUMA</strong><small>48,200 km · 19.4 h</small></div>
+            </div>
+            <div class="moon-tag" style="left:75%; top:32%">
+              <span class="moon-dot" aria-hidden="true"></span>
+              <div class="moon-label glass-card"><strong>MN-02 / KORA</strong><small>76,880 km · 31.7 h</small></div>
+            </div>
+            <div class="moon-tag" style="left:68%; top:75%">
+              <span class="moon-dot" aria-hidden="true"></span>
+              <div class="moon-label glass-card"><strong>MN-03 / VELA</strong><small>103,410 km · 46.2 h</small></div>
+            </div>
+          </div>
+
+          <div class="action-dock glass-card" aria-label="Primary actions">
+            <button><span class="line-icon icon-chart" aria-hidden="true"></span>Compare</button>
+            <button class="primary"><span class="line-icon icon-spark" aria-hidden="true"></span>Explore</button>
+            <button><span class="line-icon icon-route" aria-hidden="true"></span>Route</button>
+          </div>
+        </main>
+
+        <aside class="right-panel">
+          <section class="stats-grid" aria-label="Planetary stats">
+            <article class="stat-card glass-card teal"><div class="stat-icon icon-gauge"></div><div class="stat-main"><p class="micro-label">Gravity</p><strong>0.93g</strong><div class="progress"><span style="width:76%"></span></div></div></article>
+            <article class="stat-card glass-card cyan"><div class="stat-icon icon-cloud"></div><div class="stat-main"><p class="micro-label">Atmosphere</p><strong>N₂ / O₂</strong><div class="progress"><span style="width:88%"></span></div></div></article>
+            <article class="stat-card glass-card orange"><div class="stat-icon icon-temp"></div><div class="stat-main"><p class="micro-label">Temperature</p><strong>18°C</strong><div class="progress"><span style="width:64%"></span></div></div></article>
+            <article class="stat-card glass-card teal"><div class="stat-icon icon-moon"></div><div class="stat-main"><p class="micro-label">Moon Count</p><strong>03</strong><div class="progress"><span style="width:42%"></span></div></div></article>
+            <article class="stat-card glass-card cyan"><div class="stat-icon icon-magnet"></div><div class="stat-main"><p class="micro-label">Magnetic Field</p><strong>Stable</strong><div class="progress"><span style="width:82%"></span></div></div></article>
+            <article class="stat-card glass-card orange"><div class="stat-icon icon-zap"></div><div class="stat-main"><p class="micro-label">Difficulty</p><strong>Class B</strong><div class="progress"><span style="width:34%"></span></div></div></article>
+          </section>
+
+          <section class="mission-stack" aria-label="Recommended operations">
+            <div class="panel-title mission-title"><p class="micro-label">Lower-right missions</p><strong>Recommended Operations</strong></div>
+            <article class="mission-card glass-card"><div class="mission-icon icon-radio"></div><div><strong>Atmospheric sweep</strong><p>Launch a 14-minute ion scan through the upper cloud deck.</p></div><span class="arrow">→</span></article>
+            <article class="mission-card glass-card"><div class="mission-icon icon-locate"></div><div><strong>Polar relay drop</strong><p>Deploy low-orbit mesh beacons above the north terminator.</p></div><span class="arrow">→</span></article>
+            <article class="mission-card glass-card"><div class="mission-icon icon-route"></div><div><strong>Colony route</strong><p>Plot a low-radiation corridor for crew transfer.</p></div><span class="arrow">→</span></article>
+          </section>
+        </aside>
+      </section>
+
+      <div class="telemetry-strip grid-shell" aria-label="Live telemetry strip">
+        <span>✦ Orbit sync 99.4%</span>
+        <span>≋ Ocean salinity 3.2%</span>
+        <span>◇ Radiation low</span>
+        <span>◌ Bio-signature pending</span>
+        <span>● Axial tilt 12.8°</span>
+        <span>▧ Crust density 5.1</span>
+        <span>◎ Window T-08:42</span>
+        <span>⌖ Vector 072.18</span>
+      </div>
+    </div>
+  </body>
+</html>
